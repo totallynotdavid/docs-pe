@@ -15,8 +15,8 @@ shellcheck = "0.11.0"
 port_slot = "{{ exec(command='printf %s ' ~ config_root | quote ~ ' | cksum | cut -d\" \" -f1') }}"
 
 [env]
-# uv uses the Python mise pins instead of downloading its own.
-UV_PYTHON = { value = "{{ tools.python.path }}", tools = true }
+# uv takes the Python on PATH, which mise puts first, and never one it manages.
+UV_PYTHON_PREFERENCE = "only-system"
 PORTAL_DEV_WEB_PORT = "{{ 23000 + vars.port_slot | int % 1000 }}"
 PORTAL_DEV_POSTGRES_PORT = "{{ 24000 + vars.port_slot | int % 1000 }}"
 PORTAL_DEV_MINIO_PORT = "{{ 25000 + vars.port_slot | int % 1000 }}"
