@@ -59,20 +59,20 @@ section-order = [
 
 [tool.ruff.lint.per-file-ignores]
 "packages/portal/**/*.py" = [
-  "function-call-in-default-argument",
+  "function-call-in-parameter-default",
   "complex-structure",
-  "raw-string-in-exception",
+  "string-literal-in-exception",
   "f-string-in-exception",
-  "error-suffix-on-exception-name",
+  "exception-class-without-error-suffix",
   "unused-async",
   "typing-only-first-party-import",
   "typing-only-third-party-import",
   "typing-only-standard-library-import",
-  "raise-vanilla-args",
+  "raise-exception-with-message",
   # Route handlers are always called by Litestar's dependency injection, by
   # keyword, never positionally, so a bool query param with a default isn't
   # the ambiguous call site this rule is meant to catch.
-  "boolean-default-value-positional-argument",
+  "boolean-positional-parameter-default",
 ]
 
 [tool.mypy]
@@ -96,10 +96,10 @@ testpaths = ["tests"]
 
 [dependency-groups]
 dev = [
-  "djlint==1.54.0",
-  "mypy>=2.4.0",
+  "djlint==1.54.8",
+  "mypy>=2.4.1",
   "pyinstaller>=6.22.3",
   "pytest>=9.1.1",
-  "pytest-asyncio>=1.4.0",
-  "ruff==0.17.6",
+  "pytest-asyncio>=1.5.0",
+  "ruff==0.17.7",
 ]
