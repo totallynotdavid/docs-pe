@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "cli"
 version = "0.1.0"
 description = "Standalone lookup command-line tool."
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 dependencies = ["core"]
 
 [project.scripts]

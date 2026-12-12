@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "portal"
 version = "0.1.0"
 description = "Web portal and worker for managing fetch jobs."
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 dependencies = [
   "aioboto3>=15.0.0",
   "asyncpg>=0.32.0",
