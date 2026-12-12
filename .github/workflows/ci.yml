@@ -111,4 +111,5 @@ jobs:
           push: true
           tags: ${{ env.PORTAL_IMAGE }}
           cache-from: type=gha
-          cache-to: type=gha,mode=max
+          # The image is already pushed when the cache uploads.
+          cache-to: type=gha,mode=max,ignore-error=true
