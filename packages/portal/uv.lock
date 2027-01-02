@@ -3,10 +3,10 @@ revision = 5
 requires-python = ">=3.12"
 resolution-markers = [
     "python_full_version >= '3.15' and platform_python_implementation != 'PyPy'",
-    "python_full_version == '3.14.*' and platform_python_implementation != 'PyPy'",
-    "python_full_version < '3.14' and platform_python_implementation != 'PyPy'",
     "python_full_version >= '3.15' and platform_python_implementation == 'PyPy'",
+    "python_full_version == '3.14.*' and platform_python_implementation != 'PyPy'",
     "python_full_version == '3.14.*' and platform_python_implementation == 'PyPy'",
+    "python_full_version < '3.14' and platform_python_implementation != 'PyPy'",
     "python_full_version < '3.14' and platform_python_implementation == 'PyPy'",
 ]
 
@@ -808,15 +808,15 @@ wheels = [
 
 [[package]]
 name = "jinjax"
-version = "0.68"
+version = "0.69"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "jinja2" },
     { name = "markupsafe" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/93/09/e8993074c843013c07d676d95e30d3db707c0eb3799489bf004a0b1e2aa9/jinjax-0.68.tar.gz", hash = "sha256:34e9473000cf95fa29716d499371a1aba21ec154bb91196f9d71cfc79bf7f51e", size = 34521, upload-time = "2026-10-26T16:46:42.008Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/77/d7/9b74a36c57c7cb1f2fae322e5d8ce375b20eeb25c341306da892e88b439c/jinjax-0.69.tar.gz", hash = "sha256:81c6961dfbe5ba714f507a46a548b66b20cd4b69bb656e95d813d0d01c48e6be", size = 34934, upload-time = "2026-12-22T16:25:46.248Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/8b/6f/b9e7cc7ef2a1563cd60914693612b03cbc7b14aceda151a6c512ffab3149/jinjax-0.68-py3-none-any.whl", hash = "sha256:52bda3a17271c46038f1aed60e653fb7af898401a267a98260388a2cc3f11fd1", size = 21339, upload-time = "2026-10-26T16:46:40.988Z" },
+    { url = "https://files.pythonhosted.org/packages/91/cb/222d3fffd0a9d5e1349e4f354ca54787f843c00e27b38f55ffb06c173be1/jinjax-0.69-py3-none-any.whl", hash = "sha256:a57647c9bc81ffb276fe8ade2d50b91e6703b90435d92e8ec0176c61153f7ffb", size = 21628, upload-time = "2026-12-22T16:25:45.373Z" },
 ]
 
 [[package]]
@@ -1255,7 +1255,7 @@ requires-dist = [
     { name = "cryptography", specifier = ">=51.0.1" },
     { name = "httpx", specifier = ">=0.29.0" },
     { name = "jinja2", specifier = ">=3.1.6" },
-    { name = "jinjax", specifier = ">=0.68" },
+    { name = "jinjax", specifier = ">=0.69" },
     { name = "litestar", specifier = ">=2.25.0" },
     { name = "litestar-htmx", specifier = ">=0.5.0" },
     { name = "msgspec", specifier = ">=0.23.0" },
@@ -1263,8 +1263,8 @@ requires-dist = [
     { name = "pwdlib", extras = ["argon2"], specifier = ">=0.4.2" },
     { name = "pyotp", specifier = ">=2.12.5" },
     { name = "segno", specifier = ">=1.6.6" },
-    { name = "uvicorn", specifier = ">=0.56.0" },
-    { name = "webauthn", specifier = ">=3.0.1" },
+    { name = "uvicorn", specifier = ">=0.58.0" },
+    { name = "webauthn", specifier = ">=3.1.0" },
 ]
 
 [[package]]
@@ -1652,20 +1652,20 @@ wheels = [
 
 [[package]]
 name = "uvicorn"
-version = "0.56.0"
+version = "0.58.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
     { name = "h11" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b5/ed/e5edf642fd8ce51f4695d71ce6ac8a3396bf04ddc0c58fa1e88979096117/uvicorn-0.56.0.tar.gz", hash = "sha256:060a22a20146effda0dc29a84b500504a5645f357b796f2e53c075b39c3ca440", size = 116944, upload-time = "2026-12-07T13:56:52.882Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/2c/8f/89bff6f7703a2663a234374ee3ae9ec6b99815cb4cfbec2b9f78f781b749/uvicorn-0.58.0.tar.gz", hash = "sha256:fa388b2da85283ab6fe2d656cff2c5e067c510b10db907ef71b5903deca4c62f", size = 119380, upload-time = "2026-12-16T10:15:27.532Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/89/03/e02c59c64b5e225d7a277e10586ac3e60ddb3c9ee839ce201313520d914a/uvicorn-0.56.0-py3-none-any.whl", hash = "sha256:978b4f27e7959078085df9213cc290aa1e3eb03de47dbee9dc3522dbd861827d", size = 88595, upload-time = "2026-12-07T13:56:51.747Z" },
+    { url = "https://files.pythonhosted.org/packages/0c/91/6f86d2781c752382f77f9b7f1dbbbaafd5172e9cc7b36a9804f99a0d9007/uvicorn-0.58.0-py3-none-any.whl", hash = "sha256:438461e63406d4d7688c70cfe5b83ac9bbb3dae0554e653fe4d154c64665603e", size = 89603, upload-time = "2026-12-16T10:15:26.102Z" },
 ]
 
 [[package]]
 name = "webauthn"
-version = "3.0.1"
+version = "3.1.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cbor2" },
@@ -1674,9 +1674,9 @@ dependencies = [
     { name = "pyasn1-modules" },
     { name = "pyopenssl" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/1e/e6/31390f9f2226722d758483b2b56822c3ef89ea577523d99d5eaf0220d2fc/webauthn-3.0.1.tar.gz", hash = "sha256:da862342c91fc03fbcf9a89cee7346e55c56f8b93fbaf66cfe8a55e2f0a05f6c", size = 160641, upload-time = "2026-09-25T16:18:37.727Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/0a/a1/33c75a5e3ac769c11ff353812e7186d2111884475ef2e9e88de9fcbbe415/webauthn-3.1.0.tar.gz", hash = "sha256:257daec7a08ec0afb3207616b6f681f58ec6eb283b5694da773a05c6c7a79222", size = 187456, upload-time = "2026-12-18T18:47:58.32Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ea/5e/cc651030a1d43010234247ab4361aac17276f62b185975100ba62aa00cf7/webauthn-3.0.1-py3-none-any.whl", hash = "sha256:9927b2f530773bd1d7f8194cd643a2e634a20995ea31f2d8f7a3e70b11c93e31", size = 73910, upload-time = "2026-09-25T16:18:36.405Z" },
+    { url = "https://files.pythonhosted.org/packages/a0/4c/737e9937606e13e4200724e0e49b2ea13dfb56e8f5f297d998f6b6c77973/webauthn-3.1.0-py3-none-any.whl", hash = "sha256:e1a709c4d209a6f109830eb51e3b56a3c24f35a6d856ea89d93d208d865bd65f", size = 77744, upload-time = "2026-12-18T18:47:57.505Z" },
 ]
 
 [[package]]
